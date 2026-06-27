@@ -1,1 +1,1 @@
-# -Claude-2.0
+# KrovMart template
