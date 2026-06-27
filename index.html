@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Металлочерепица и профнастил в Алматы - KrovMart</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Geologica:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="topbar__container">
+      <p class="topbar__meta">Алматы и регионы • Оптово-розничный склад</p>
+      <a class="topbar__phone" href="tel:+77077770269">+7 707 777 0269</a>
+    </div>
+  </header>
+
+  <header class="site-header" id="home">
+    <div class="site-header__container">
+      <a class="site-header__brand" href="#home">KrovMart</a>
+
+      <button
+        class="site-header__menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+        aria-label="Открыть меню"
+      >
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="site-header__nav" aria-label="Основная навигация">
+        <a class="site-header__link" href="#about">О компании</a>
+        <a class="site-header__link" href="#catalog">Каталог</a>
+        <a class="site-header__link" href="#calculator">Калькулятор</a>
+        <a class="site-header__link" href="#cases">Кейсы</a>
+        <a class="site-header__link" href="#map">Карта</a>
+        <a class="site-header__link" href="#contacts">Контакты</a>
+      </nav>
+
+      <a class="site-header__cta" href="#request">Запросить расчет</a>
+    </div>
+  </header>
+
+  <aside class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <div class="mobile-menu__panel">
+      <button class="mobile-menu__close" type="button" aria-label="Закрыть меню">×</button>
+      <nav class="mobile-menu__nav" aria-label="Мобильная навигация">
+        <a href="#about">О компании</a>
+        <a href="#catalog">Каталог</a>
+        <a href="#calculator">Калькулятор</a>
+        <a href="#cases">Кейсы</a>
+        <a href="#map">Карта</a>
+        <a href="#request">Вызвать замерщика</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+    </div>
+    <button class="mobile-menu__overlay" type="button" aria-label="Закрыть меню"></button>
+  </aside>
+
+  <main>
+    <section class="hero" id="request" aria-labelledby="hero-heading">
+      <div class="hero__container">
+        <div class="hero__content">
+          <p class="hero__eyebrow">Кровельные материалы с доставкой</p>
+          <h1 id="hero-heading" class="hero__heading">Металлочерепица и профнастил напрямую от поставщика</h1>
+          <p class="hero__offer">Цена от <strong>1950 ₸/м²</strong> с расчетом в день обращения</p>
+          <ul class="hero__points" role="list">
+            <li>Цены от 1950 ₸/м² без переплат посредникам</li>
+            <li>Бесплатный расчет за 2 дня по вашим размерам</li>
+            <li>Доставка и замер в Алматы и области</li>
+            <li>Гарантия до 15 лет и официальные сертификаты</li>
+          </ul>
+          <div class="hero__actions">
+            <a class="hero__cta hero__cta--primary" href="#calculator">Рассчитать стоимость</a>
+            <a class="hero__cta hero__cta--ghost" href="https://wa.me/77077770269">Написать в WhatsApp</a>
+          </div>
+        </div>
+
+        <form class="hero__form" id="lead-form" aria-label="Форма заявки" novalidate>
+          <p class="hero__form-title">Оставьте заявку</p>
+          <p class="hero__form-subtitle">Подготовим расчет по вашему проекту и подберем покрытие под бюджет.</p>
+          <label>
+            <span>Имя</span>
+            <input id="lead-name" type="text" name="name" placeholder="Как к вам обращаться" autocomplete="name" />
+          </label>
+          <label>
+            <span>Телефон</span>
+            <input id="lead-phone" type="tel" name="phone" placeholder="+7 (___) ___-__-__" autocomplete="tel" />
+          </label>
+          <button id="lead-submit" type="submit" data-track="lead_submit">Получить расчет за 15 минут</button>
+          <p class="hero__form-feedback" id="lead-feedback" hidden></p>
+          <p class="hero__form-note">Нажимая кнопку, вы соглашаетесь на обработку персональных данных.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="lead-strip" aria-label="Ключевые преимущества">
+      <div class="lead-strip__container">
+        <article>
+          <h3>Рассрочка 0-0-12</h3>
+          <p>Kaspi Red и партнерские банки без скрытых комиссий.</p>
+        </article>
+        <article>
+          <h3>Просчет за 15 минут</h3>
+          <p>Онлайн-смета с доборными элементами и крепежом.</p>
+        </article>
+        <article>
+          <h3>Склад в Алматы</h3>
+          <p>Часть позиций всегда в наличии, без долгого ожидания.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="calculator" id="calculator" aria-labelledby="calculator-heading">
+      <div class="section-head">
+        <p class="section-eyebrow">Смета онлайн</p>
+        <h2 id="calculator-heading">Калькулятор стоимости кровли</h2>
+      </div>
+      <div class="calculator__container">
+        <form class="calculator__form" aria-label="Калькулятор стоимости">
+          <label>
+            <span>Площадь крыши (м²)</span>
+            <input id="calc-area" type="number" min="20" value="120" />
+          </label>
+          <label>
+            <span>Материал</span>
+            <select id="calc-material">
+              <option value="metal" selected>Металлочерепица</option>
+              <option value="profnastil">Профнастил</option>
+              <option value="sandwich">Сэндвич-панели</option>
+            </select>
+          </label>
+          <label>
+            <span>Толщина</span>
+            <select id="calc-thickness">
+              <option value="0.45" selected>0.45 мм</option>
+              <option value="0.5">0.50 мм</option>
+            </select>
+          </label>
+          <label>
+            <input id="calc-install" type="checkbox" checked />
+            <span>Нужен монтаж</span>
+          </label>
+          <button id="calc-button" type="button">Показать смету</button>
+        </form>
+        <div class="calculator__result" aria-live="polite">
+          <p class="calculator__label">Предварительная стоимость</p>
+          <p class="calculator__value" id="calc-result">от 378 000 ₸ до 448 000 ₸</p>
+          <p class="calculator__desc">Это ориентировочная сумма с учетом материала и базовых комплектующих. Точную смету отправим в WhatsApp.</p>
+          <a class="calculator__cta" id="calc-whatsapp-link" href="https://wa.me/77077770269">Получить точный расчет в WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about" aria-labelledby="about-heading">
+      <div class="about__container">
+        <figure class="about__media">
+          <img src="https://images.unsplash.com/photo-1494522358652-f30e61a60313?q=80&w=1200&auto=format&fit=crop" alt="Выставка образцов кровельных материалов" width="1200" height="900" loading="lazy" />
+          <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?q=80&w=1000&auto=format&fit=crop" alt="Монтаж кровли на объекте" width="1000" height="600" loading="lazy" />
+        </figure>
+        <div class="about__content">
+          <p class="section-eyebrow">О компании</p>
+          <h2 id="about-heading">Материалы, которые превращают дом в уверенную конструкцию</h2>
+          <p>
+            Мы поставляем металлочерепицу, профнастил и водосточные системы для частных и коммерческих объектов.
+            Работаем с проверенными заводами, поэтому вы получаете стабильную геометрию листа и предсказуемый срок службы.
+          </p>
+          <p>
+            Главная задача сайта - быстро дать клиенту стоимость, сроки и понятный следующий шаг. Поэтому каждый блок
+            структурирован: что продаем, почему нам доверяют, кто в команде и как выглядит результат на реальных объектах.
+          </p>
+          <a class="about__cta" href="#catalog">Получить консультацию по покрытиям</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="catalog" id="catalog" aria-labelledby="catalog-heading">
+      <div class="section-head">
+        <p class="section-eyebrow">Продукция</p>
+        <h2 id="catalog-heading">Каталог материалов</h2>
+      </div>
+      <ul class="catalog__grid" role="list">
+        <li class="catalog-card">
+          <img src="https://picsum.photos/seed/metal-roof-main/1200/800" onerror="this.onerror=null;this.src='https://picsum.photos/seed/metal-roof-fallback/1200/800';" alt="Кровельная металлочерепица" width="900" height="700" loading="lazy" />
+          <h3>Кровельная металлочерепица</h3>
+          <p>Профили Monterrey, Kvinta Plus, Bavaria с толщиной 0.45-0.5 мм.</p>
+        </li>
+        <li class="catalog-card">
+          <img src="https://images.unsplash.com/photo-1621905251918-48416bd8575a?q=80&w=900&auto=format&fit=crop" onerror="this.onerror=null;this.src='https://picsum.photos/seed/sandwich-panels-fallback/1200/800';" alt="Сэндвич-панели" width="900" height="700" loading="lazy" />
+          <h3>Сэндвич-панели</h3>
+          <p>Для складов, ангаров и быстровозводимых коммерческих зданий.</p>
+        </li>
+        <li class="catalog-card">
+          <img src="https://picsum.photos/seed/fence-panels-main/1200/800" onerror="this.onerror=null;this.src='https://picsum.photos/seed/fence-panels-fallback/1200/800';" alt="Заборные панели" width="900" height="700" loading="lazy" />
+          <h3>Заборные панели</h3>
+          <p>Листы с защитным покрытием, доборные элементы и крепеж в комплекте.</p>
+        </li>
+        <li class="catalog-card">
+          <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?q=80&w=900&auto=format&fit=crop" onerror="this.onerror=null;this.src='https://picsum.photos/seed/drain-systems-fallback/1200/800';" alt="Водосточные системы" width="900" height="700" loading="lazy" />
+          <h3>Водосточные системы</h3>
+          <p>Пластик и металл с подбором диаметров под конкретный уклон кровли.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="stats" aria-label="Показатели компании">
+      <div class="stats__container">
+        <article><h3>4 млн м²</h3><p>материалов поставили с 2014 года</p></article>
+        <article><h3>10 лет</h3><p>работаем на рынке кровельных решений</p></article>
+        <article><h3>4 офиса</h3><p>Алматы, Астана, Шымкент, Караганда</p></article>
+        <article><h3>20+ специалистов</h3><p>в отделах продаж, логистики и монтажа</p></article>
+      </div>
+    </section>
+
+    <section class="partners" aria-labelledby="partners-heading">
+      <div class="section-head">
+        <p class="section-eyebrow">Доверие</p>
+        <h2 id="partners-heading">Наши поставщики и партнеры</h2>
+      </div>
+      <ul class="partners__grid" role="list">
+        <li>Stynergy</li>
+        <li>Металл Профиль</li>
+        <li>Grand Line</li>
+        <li>Технониколь</li>
+        <li>Ruukki</li>
+        <li>VSMPO Steel</li>
+        <li>BI Group</li>
+        <li>Volman</li>
+      </ul>
+    </section>
+
+    <section class="trust" aria-labelledby="trust-heading">
+      <div class="section-head">
+        <p class="section-eyebrow">Почему мы</p>
+        <h2 id="trust-heading">Почему клиенты доверяют именно нам</h2>
+      </div>
+      <div class="trust__grid">
+        <article><h3>Фиксация цены в договоре</h3><p>Стоимость и сроки поставки фиксируем до отгрузки.</p></article>
+        <article><h3>Гарантия до 15 лет</h3><p>Работаем с сертифицированными заводами и официальной гарантией.</p></article>
+        <article><h3>Отгрузка за 24 часа</h3><p>Популярные позиции доступны со склада в Алматы.</p></article>
+        <article><h3>Замер и аудит проекта</h3><p>Инженер помогает избежать перерасхода и ошибок в доборах.</p></article>
+        <article><h3>Рассрочка и поэтапная оплата</h3><p>Подбираем комфортный формат платежа под объект.</p></article>
+        <article><h3>Сервис после продажи</h3><p>Остаемся на связи по монтажу, гарантии и дополнительным поставкам.</p></article>
+      </div>
+    </section>
+
+    <section class="certificates" aria-labelledby="certificates-heading">
+      <div class="section-head">
+        <p class="section-eyebrow">Подтверждение качества</p>
+        <h2 id="certificates-heading">Сертификаты и соответствие ГОСТ</h2>
+      </div>
+      <div class="certificates__grid">
+        <article><h3>Сертификат соответствия</h3><p>Покрытия и металл соответствуют техническим регламентам.</p></article>
+        <article><h3>Паспорт качества партии</h3><p>Каждая отгрузка сопровождается документами от производителя.</p></article>
+        <article><h3>Гарантийные обязательства</h3><p>Гарантия на покрытие и заводскую геометрию листа.</p></article>
+      </div>
+    </section>
+
+    <section class="team" aria-labelledby="team-heading">
+      <div class="section-head">
+        <p class="section-eyebrow">Команда</p>
+        <h2 id="team-heading">Ваши менеджеры и инженеры проекта</h2>
+      </div>
+      <div class="team__grid">
+        <article class="team-card"><img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=700&auto=format&fit=crop" alt="Менеджер продаж Марат" width="700" height="900" loading="lazy" /><h3>Марат С.</h3><p>Руководитель продаж</p></article>
+        <article class="team-card"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=700&auto=format&fit=crop" alt="Инженер проекта Тимур" width="700" height="900" loading="lazy" /><h3>Тимур Р.</h3><p>Инженер проекта</p></article>
+        <article class="team-card"><img src="https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?q=80&w=700&auto=format&fit=crop" alt="Специалист по расчетам Айша" width="700" height="900" loading="lazy" /><h3>Айша Н.</h3><p>Специалист по расчетам</p></article>
+        <article class="team-card"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=700&auto=format&fit=crop" alt="Клиентский менеджер Камиля" width="700" height="900" loading="lazy" /><h3>Камиля А.</h3><p>Клиентский менеджер</p></article>
+        <article class="team-card"><img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=700&auto=format&fit=crop" alt="Логист Алина" width="700" height="900" loading="lazy" /><h3>Алина М.</h3><p>Логист</p></article>
+        <article class="team-card"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=700&auto=format&fit=crop" alt="Монтажник Аскар" width="700" height="900" loading="lazy" /><h3>Аскар Н.</h3><p>Монтажный отдел</p></article>
+        <article class="team-card"><img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=700&auto=format&fit=crop" alt="Технический специалист Илья" width="700" height="900" loading="lazy" /><h3>Илья Ф.</h3><p>Технический специалист</p></article>
+        <article class="team-card"><img src="https://images.unsplash.com/photo-1506277886164-e25aa3f4ef7f?q=80&w=700&auto=format&fit=crop" alt="Менеджер проекта Ильяс" width="700" height="900" loading="lazy" /><h3>Ильяс Т.</h3><p>Менеджер проекта</p></article>
+      </div>
+    </section>
+
+    <section class="quote" aria-labelledby="quote-heading">
+      <div class="quote__container">
+        <img src="https://images.pexels.com/photos/323780/pexels-photo-323780.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="Схема пирога кровли с утеплителем" width="1200" height="800" loading="lazy" />
+        <div>
+          <h2 id="quote-heading">Получите точный расчет и доставку кровли бесплатно</h2>
+          <p>Оставьте свой номер телефона, и инженер свяжется с вами в течение 15 минут.</p>
+          <a href="#request">Получить расчет</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="article" aria-labelledby="article-heading">
+      <div class="article__container">
+        <h2 id="article-heading">Металлочерепица: где применяется и почему ее выбирают</h2>
+        <p>
+          Металлочерепица подходит для коттеджей, таунхаусов, коммерческих строений и навесов. Она легче натуральной
+          черепицы, быстрее монтируется и дает понятный бюджет на весь цикл работ.
+        </p>
+        <p>
+          При выборе важно смотреть не только на цену листа, но и на толщину металла, класс покрытия, гарантию производителя
+          и корректный набор доборных элементов.
+        </p>
+        <ul>
+          <li>Толщина стали 0.45-0.5 мм - оптимальный баланс ресурса и стоимости.</li>
+          <li>Покрытия полиэстер, матполиэстер, пурал для разных климатических нагрузок.</li>
+          <li>Полный комплект: конек, ендова, планки, саморезы, уплотнители и вентиляция.</li>
+          <li>Профессиональный замер снижает перерасход и ошибки при монтаже.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="cases" id="cases" aria-labelledby="cases-heading">
+      <div class="section-head">
+        <p class="section-eyebrow">Проекты</p>
+        <h2 id="cases-heading">Кейсы</h2>
+      </div>
+      <div class="cases__grid">
+        <article class="case-card"><h3>Склад 2400 м²</h3><p>Поставка профлиста HC35 и монтаж доборных элементов за 12 дней.</p></article>
+        <article class="case-card"><h3>Коттеджный поселок</h3><p>52 дома с единым тоном покрытия и централизованной логистикой.</p></article>
+        <article class="case-card"><h3>Автосервис</h3><p>Сэндвич-панели и водосток под ключ с техническим сопровождением.</p></article>
+        <article class="case-card"><h3>Частный дом</h3><p>Замер, подбор профиля и аккуратный монтаж металлочерепицы за 6 дней.</p></article>
+        <article class="case-card"><h3>Логистический центр</h3><p>Срочная отгрузка 18 тонн оцинкованного листа с доставкой по графику.</p></article>
+        <article class="case-card"><h3>Торговый павильон</h3><p>Фасадные панели и кровля в одном цвете для цельного внешнего вида.</p></article>
+      </div>
+    </section>
+
+    <section class="map-section" id="map" aria-labelledby="map-heading">
+      <div class="section-head">
+        <p class="section-eyebrow">Где мы находимся</p>
+        <h2 id="map-heading">Склад и офис на карте</h2>
+      </div>
+      <div class="map-section__container">
+        <div class="map-section__meta">
+          <h3>Алматы, проспект Райымбека, 237а</h3>
+          <p>Приезжайте на склад, чтобы посмотреть образцы покрытий и получить просчет на месте.</p>
+          <a href="https://2gis.kz/almaty/search/%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%20%D0%A0%D0%B0%D0%B9%D1%8B%D0%BC%D0%B1%D0%B5%D0%BA%D0%B0%2C%20237%D0%B0" target="_blank" rel="noopener noreferrer">Открыть в 2GIS</a>
+        </div>
+        <div class="map-section__map" id="krovmart-map" role="img" aria-label="Карта с расположением офиса"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contacts">
+    <div class="site-footer__container">
+      <div>
+        <p class="site-footer__brand">KrovMart</p>
+        <p>Металлочерепица, профнастил и комплектующие с гарантией.</p>
+      </div>
+      <div>
+        <h3>Контакты</h3>
+        <p>Алматы, ул. Складская, 17</p>
+        <p><a href="tel:+77077770269">+7 707 777 0269</a></p>
+        <p><a href="mailto:sales@krovmart.kz">sales@krovmart.kz</a></p>
+      </div>
+      <div>
+        <h3>Режим работы</h3>
+        <p>Пн-Пт: 09:00-19:00</p>
+        <p>Сб: 10:00-16:00</p>
+        <p>Вс: выходной</p>
+      </div>
+    </div>
+    <p class="site-footer__copy">© 2026 KrovMart. Все права защищены.</p>
+  </footer>
+
+  <div class="mobile-sticky-cta" aria-label="Быстрые действия">
+    <a href="tel:+77077770269">Позвонить</a>
+    <a href="https://wa.me/77077770269">WhatsApp</a>
+    <a href="#calculator">Расчет</a>
+  </div>
+
+  <button class="back-to-top" id="back-to-top" type="button" aria-label="Вернуться наверх">
+    ↑
+  </button>
+
+  <script>
+    const navLinks = document.querySelectorAll('.site-header__link');
+    const sections = document.querySelectorAll('#about, #catalog, #calculator, #cases, #map, #contacts');
+    const menuToggle = document.querySelector('.site-header__menu-toggle');
+    const mobileMenu = document.querySelector('.mobile-menu');
+    const mobileClose = document.querySelector('.mobile-menu__close');
+    const mobileOverlay = document.querySelector('.mobile-menu__overlay');
+    const mobileLinks = document.querySelectorAll('.mobile-menu__nav a');
+    const backToTopButton = document.querySelector('#back-to-top');
+    const leadForm = document.querySelector('#lead-form');
+    const leadName = document.querySelector('#lead-name');
+    const leadPhone = document.querySelector('#lead-phone');
+    const leadSubmit = document.querySelector('#lead-submit');
+    const leadFeedback = document.querySelector('#lead-feedback');
+
+    const LEAD_ENDPOINT = window.LEAD_ENDPOINT || '';
+    const YANDEX_COUNTER_ID = Number(window.YANDEX_COUNTER_ID || 0);
+    const DGIS_MAP_KEY = '65fef31a-5646-40ef-8a20-22b5f7726741';
+
+    const setActiveLink = (id) => {
+      navLinks.forEach((link) => {
+        link.classList.toggle('is-active', link.getAttribute('href') === `#${id}`);
+      });
+    };
+
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              setActiveLink(entry.target.id);
+            }
+          });
+        },
+        { rootMargin: '-35% 0px -55% 0px', threshold: 0.01 }
+      );
+
+      sections.forEach((section) => observer.observe(section));
+    }
+
+    const openMenu = () => {
+      mobileMenu.classList.add('is-open');
+      mobileMenu.setAttribute('aria-hidden', 'false');
+      menuToggle.setAttribute('aria-expanded', 'true');
+      document.body.classList.add('no-scroll');
+    };
+
+    const closeMenu = () => {
+      mobileMenu.classList.remove('is-open');
+      mobileMenu.setAttribute('aria-hidden', 'true');
+      menuToggle.setAttribute('aria-expanded', 'false');
+      document.body.classList.remove('no-scroll');
+    };
+
+    menuToggle.addEventListener('click', openMenu);
+    mobileClose.addEventListener('click', closeMenu);
+    mobileOverlay.addEventListener('click', closeMenu);
+
+    mobileLinks.forEach((link) => {
+      link.addEventListener('click', closeMenu);
+    });
+
+    navLinks.forEach((link) => {
+      link.addEventListener('click', () => {
+        const targetId = link.getAttribute('href').slice(1);
+        setActiveLink(targetId);
+      });
+    });
+
+    window.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && mobileMenu.classList.contains('is-open')) {
+        closeMenu();
+      }
+    });
+
+    const calcArea = document.querySelector('#calc-area');
+    const calcMaterial = document.querySelector('#calc-material');
+    const calcThickness = document.querySelector('#calc-thickness');
+    const calcInstall = document.querySelector('#calc-install');
+    const calcButton = document.querySelector('#calc-button');
+    const calcResult = document.querySelector('#calc-result');
+    const calcWhatsappLink = document.querySelector('#calc-whatsapp-link');
+
+    const materialRate = {
+      metal: 1950,
+      profnastil: 1650,
+      sandwich: 2450,
+    };
+
+    const thicknessFactor = {
+      '0.45': 1,
+      '0.5': 1.14,
+    };
+
+    const formatCurrency = (value) => {
+      return new Intl.NumberFormat('ru-RU').format(Math.round(value));
+    };
+
+    const trackEvent = (eventName, params = {}) => {
+      if (typeof window.gtag === 'function') {
+        window.gtag('event', eventName, params);
+      }
+
+      if (YANDEX_COUNTER_ID && typeof window.ym === 'function') {
+        window.ym(YANDEX_COUNTER_ID, 'reachGoal', eventName, params);
+      }
+
+      if (Array.isArray(window.dataLayer)) {
+        window.dataLayer.push({ event: eventName, ...params });
+      }
+    };
+
+    const showLeadFeedback = (message, isError = false) => {
+      leadFeedback.textContent = message;
+      leadFeedback.hidden = false;
+      leadFeedback.classList.toggle('is-error', isError);
+      leadFeedback.classList.toggle('is-success', !isError);
+    };
+
+    const normalizePhoneDigits = (value) => {
+      const digits = value.replace(/\D/g, '');
+      if (!digits) {
+        return '';
+      }
+
+      if (digits[0] === '8') {
+        return `7${digits.slice(1, 11)}`;
+      }
+
+      if (digits[0] === '7') {
+        return digits.slice(0, 11);
+      }
+
+      return `7${digits.slice(0, 10)}`;
+    };
+
+    const formatPhone = (value) => {
+      const digits = normalizePhoneDigits(value);
+      const local = digits.slice(1);
+      const p1 = local.slice(0, 3);
+      const p2 = local.slice(3, 6);
+      const p3 = local.slice(6, 8);
+      const p4 = local.slice(8, 10);
+
+      let result = '+7';
+      if (p1) {
+        result += ` (${p1}`;
+      }
+      if (p1.length === 3) {
+        result += ')';
+      }
+      if (p2) {
+        result += ` ${p2}`;
+      }
+      if (p3) {
+        result += `-${p3}`;
+      }
+      if (p4) {
+        result += `-${p4}`;
+      }
+
+      return result;
+    };
+
+    const getUtmPayload = () => {
+      const params = new URLSearchParams(window.location.search);
+      return {
+        utm_source: params.get('utm_source') || '',
+        utm_medium: params.get('utm_medium') || '',
+        utm_campaign: params.get('utm_campaign') || '',
+      };
+    };
+
+    const validateLeadForm = () => {
+      let isValid = true;
+      const nameValue = leadName.value.trim();
+      const phoneDigits = normalizePhoneDigits(leadPhone.value);
+
+      leadName.classList.remove('is-invalid');
+      leadPhone.classList.remove('is-invalid');
+
+      if (nameValue.length < 2) {
+        leadName.classList.add('is-invalid');
+        isValid = false;
+      }
+
+      if (phoneDigits.length !== 11) {
+        leadPhone.classList.add('is-invalid');
+        isValid = false;
+      }
+
+      return isValid;
+    };
+
+    leadPhone.addEventListener('input', (event) => {
+      event.target.value = formatPhone(event.target.value);
+      event.target.classList.remove('is-invalid');
+    });
+
+    leadName.addEventListener('input', () => {
+      leadName.classList.remove('is-invalid');
+    });
+
+    leadForm.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      leadFeedback.hidden = true;
+
+      if (!validateLeadForm()) {
+        showLeadFeedback('Проверьте имя и номер телефона. Формат: +7 (___) ___-__-__.', true);
+        trackEvent('lead_form_error', { form: 'hero' });
+        return;
+      }
+
+      const payload = {
+        name: leadName.value.trim(),
+        phone: normalizePhoneDigits(leadPhone.value),
+        page: window.location.href,
+        estimate: calcResult.textContent,
+        ...getUtmPayload(),
+      };
+
+      leadSubmit.disabled = true;
+
+      try {
+        if (LEAD_ENDPOINT) {
+          const response = await fetch(LEAD_ENDPOINT, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(payload),
+          });
+
+          if (!response.ok) {
+            throw new Error('lead request failed');
+          }
+        }
+
+        showLeadFeedback('Спасибо. Заявка принята, менеджер свяжется с вами в течение 15 минут.');
+        leadForm.reset();
+        trackEvent('lead_submit_success', { form: 'hero' });
+      } catch (error) {
+        showLeadFeedback('Не удалось отправить заявку. Попробуйте снова или напишите в WhatsApp.', true);
+        trackEvent('lead_submit_error', { form: 'hero' });
+      } finally {
+        leadSubmit.disabled = false;
+      }
+    });
+
+    calcButton.addEventListener('click', () => {
+      const area = Math.max(Number(calcArea.value) || 0, 20);
+      const material = materialRate[calcMaterial.value];
+      const thickness = thicknessFactor[calcThickness.value];
+      const installRate = calcInstall.checked ? 1250 : 0;
+
+      const base = area * (material * thickness + installRate);
+      const low = base * 0.92;
+      const high = base * 1.08;
+
+      calcResult.textContent = `от ${formatCurrency(low)} ₸ до ${formatCurrency(high)} ₸`;
+
+      const whatsappText = encodeURIComponent(
+        `Здравствуйте! Нужен расчет кровли. Площадь: ${area} м², материал: ${calcMaterial.value}, толщина: ${calcThickness.value} мм, монтаж: ${calcInstall.checked ? 'да' : 'нет'}. Смета на сайте: ${calcResult.textContent}.`
+      );
+      calcWhatsappLink.href = `https://wa.me/77077770269?text=${whatsappText}`;
+      trackEvent('calculator_used', { area, material: calcMaterial.value, thickness: calcThickness.value });
+    });
+
+    const trackedButtons = document.querySelectorAll('[data-track]');
+    const telLinks = document.querySelectorAll('a[href^="tel:"]');
+    const whatsappLinks = document.querySelectorAll('a[href*="wa.me"]');
+
+    trackedButtons.forEach((button) => {
+      button.addEventListener('click', () => {
+        trackEvent(button.dataset.track, { source: 'button' });
+      });
+    });
+
+    telLinks.forEach((link) => {
+      link.addEventListener('click', () => {
+        trackEvent('phone_click', { href: link.getAttribute('href') });
+      });
+    });
+
+    whatsappLinks.forEach((link) => {
+      link.addEventListener('click', () => {
+        trackEvent('whatsapp_click', { href: link.getAttribute('href') });
+      });
+    });
+
+    const toggleBackToTop = () => {
+      backToTopButton.classList.toggle('is-visible', window.scrollY > 500);
+    };
+
+    backToTopButton.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      trackEvent('back_to_top_click');
+    });
+
+    window.addEventListener('scroll', toggleBackToTop, { passive: true });
+    toggleBackToTop();
+
+    const init2gisMap = () => {
+      if (!window.DG || !window.DG.then) {
+        return;
+      }
+
+      window.DG.then(() => {
+        const map = window.DG.map('krovmart-map', {
+          center: [43.265082, 76.903616],
+          zoom: 16,
+        });
+
+        window.DG.marker([43.265082, 76.903616]).addTo(map).bindPopup('KrovMart, проспект Райымбека, 237а');
+      });
+    };
+
+    const mapScript = document.createElement('script');
+    mapScript.src = `https://maps.api.2gis.ru/2.0/loader.js?pkg=full&lazy=true&key=${DGIS_MAP_KEY}`;
+    mapScript.async = true;
+    mapScript.onload = init2gisMap;
+    document.head.appendChild(mapScript);
+  </script>
+
+</body>
+</html>
